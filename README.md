@@ -28,5 +28,10 @@ Before running the scanner, ensure you have the following installed:
      4. Click "Start Scanning".
         Tip: You can click "Skip TCP & Proceed" at any time to halt the initial scan and immediately test the real delay of the currently passed configs.
      5. Once finished, click "Copy Top 21 Configs" or find the generated 21.txt file in your selected folder.
+  
+        
 ⚠️ *Disclaimer:*
 This tool is for educational and network testing purposes only.
+
+
+xray core : [https://github.com/XTLS/Xray-core](url)
